@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T15:41:56Z",
+  "generated": "2026-12-02T00:50:39Z",
   "org": {
     "followers": 34,
     "public_repos": 68
@@ -22,6 +22,10 @@
     }
   ],
   "awesome": [
+    {
+      "title": "📘 Core Documents",
+      "n": 7
+    },
     {
       "title": "Books",
       "n": 7
@@ -56,11 +60,11 @@
     },
     {
       "title": "Internship and Company",
-      "n": 263
+      "n": 7
     },
     {
       "title": "Postdoc Opportunities",
-      "n": 128
+      "n": 4
     },
     {
       "title": "Miscellaneous",
@@ -120,7 +124,7 @@
       "html_url": "https://github.com/AutoGeoAI4Sci/papers",
       "language": "Shell",
       "name": "papers",
-      "pushed_at": "2026-11-25T23:48:32Z",
+      "pushed_at": "2026-12-01T14:24:14Z",
       "stargazers_count": 1,
       "topics": []
     },
@@ -144,7 +148,7 @@
       "html_url": "https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai",
       "language": null,
       "name": "awesome-autonomous-geoai",
-      "pushed_at": "2026-11-21T15:02:20Z",
+      "pushed_at": "2026-12-01T14:32:16Z",
       "stargazers_count": 22,
       "topics": []
     },
@@ -420,7 +424,7 @@
       "html_url": "https://github.com/AutoGeoAI4Sci/AutoGeoAI4Sci.github.io",
       "language": "HTML",
       "name": "AutoGeoAI4Sci.github.io",
-      "pushed_at": "2026-11-26T15:41:44Z",
+      "pushed_at": "2026-11-26T15:41:57Z",
       "stargazers_count": 0,
       "topics": []
     },
